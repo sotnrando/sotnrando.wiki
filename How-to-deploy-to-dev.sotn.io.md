@@ -12,6 +12,7 @@ Once you finished committing and pushing all your progress to development and ar
 
 ```
 # Step 1: Update the submodule
+git submodule update --init
 git submodule update --remote --merge
 
 # Step 2: Add the submodule changes to the staging area
