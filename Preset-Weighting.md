@@ -12,7 +12,7 @@
 
 ` 3000    thru     5999    *Unassigned*`
 
-` 6000    thru     6999    Bounty Hunter Variants`
+` 6000    thru     6999    (External) Bounty Hunter Variants`
 
 ` 7000    thru     7999    *Unassigned*`
 
